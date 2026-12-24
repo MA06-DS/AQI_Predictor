@@ -1,3 +1,12 @@
+- name: Check requirements
+  run: |
+    pwd
+    git branch --show-current
+    cat -n requirements-github.txt
+
+- name: Install dependencies
+  run: pip install -r requirements-github.txt
+
 name: Hourly AQI Update
 
 on:
