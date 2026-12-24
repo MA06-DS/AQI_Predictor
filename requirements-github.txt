@@ -1,8 +1,10 @@
-﻿numpy==2.4.6
+
+numpy==2.4.6
 pandas
 requests
 python-dotenv
 hopsworks
+hsfs @ git+https://github.com/logicalclocks/feature-store-api.git@3.7.9#subdirectory=python
 pyarrow
 hops-deltalake
 joblib
