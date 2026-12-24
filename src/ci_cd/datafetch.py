@@ -96,11 +96,10 @@ TIMEZONE = "Asia/Karachi"
 # 5. FIXED OPENAQ SOURCE
 # ============================================================
 
-OPENAQ_LOCATION_ID = 6135426
-OPENAQ_LOCATION_NAME = "Aga Khan University Main Campus"
-OPENAQ_SENSOR_ID = 14744851
+OPENAQ_LOCATION_ID = 4838122
+OPENAQ_LOCATION_NAME = "Urban Unit Karachi"
+OPENAQ_SENSOR_ID = 13407059
 OPENAQ_PARAMETER = "pm25"
-
 
 # ============================================================
 # 6. API ENDPOINTS
